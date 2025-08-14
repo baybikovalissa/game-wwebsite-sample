@@ -1,0 +1,462 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+body {
+     font-family: "Poppins", sans-serif;
+     font-weight: 400;
+     color: #fff;
+     font-size: 16px;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.wrapper {
+    background: linear-gradient(181deg, #000 0.82%, #4A2800 129.1%);
+    backdrop-filter: blur(7px);
+    width: 100%;
+}
+
+.container {
+    width: 1400px;
+    margin: 0 auto;
+}
+
+header {
+    padding: 50px 0;
+
+}
+
+header .logo, 
+footer .blocks .logo
+ {
+    text-transform: uppercase;
+    font-size:  29px;
+    font-weight: 800;
+}
+
+header nav {
+    float: right;
+    width:50%;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    z-index: 2;
+    position: relative;
+}
+
+header nav ul li {
+    display: inline-block;
+
+}
+
+header nav ul li a {
+    color: #fff;
+}
+
+header nav ul li.active::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 5px;
+    background: #DC7000;
+    border-radius:  10px;
+    position: relative;
+    top: 10px;
+    left: -15px;
+
+
+}
+
+header nav ul li:not(.active):not(.btn) a:hover
+{
+    border-bottom: 5px solid #DC7000;
+
+}
+
+header nav ul li.btn a, .email .block button {
+    background: #DC7000;
+    padding: 10px 17px;
+    border-radius:  5px;
+    transition: all 500ms ease;
+}
+
+header nav ul li.btn a:hover, .email .block button:hover {
+    background:#FA9021;
+}
+
+.hero {
+    padding: bottom 100px;
+    position: relative;
+}
+
+.hero--info {
+    width: 530px;
+    padding-top: 70px;
+    padding-bottom: 100px;
+
+}
+
+.hero--info-title {
+    font-size:  20px;
+    color: #E87D0E;
+    font-weight: 700;
+    padding-bottom: 17px;
+}
+
+.hero--info h1 {
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 140%;
+}
+
+.hero--info p {
+    font-weight: 500;
+    line-height: 170%;
+    margin: 30px 0;
+}
+
+.hero--info .btn {
+   border-radius: 40px; 
+   background: linear-gradient(92deg, #FA8305 2.08%, #FB9E3C 117.25%);
+   border-radius: 50px;
+   color: #fff;
+   padding: 15px 30px; 
+   border: 0px;
+   transition: all 500ms ease;
+   font-size: 17px;
+}
+
+.hero--info .btn:hover {
+    cursor:pointer;
+    transform: scale(1.1);
+
+}
+
+.hero img {
+    position: absolute;
+    top: -150px;
+    right: 0;
+}
+
+/* Блок с играми */
+
+.trending {
+    padding-top: 50px;
+}
+
+.trending h3 {
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.trending .see-all, .projects .see-all {
+    color: #fff;
+    border-radius: 10px;
+    background: #25211d;
+    padding: 12px 32px;
+    float: right;
+    display: block;
+    transition: all 500ms ease;
+}
+
+
+.trending .see-all:hover , .projects .see-all:hover {
+    transform: scale(1.1);
+}
+
+.trending .games {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 50px 0;
+}
+
+.trending .games span {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.trending .games span img {
+    position: relative;
+    top: 5px;
+    margin-right: 8px;
+}
+
+.big-text 
+{
+    padding: 50px 0;
+    width: 800px;
+color: #FFF;
+text-align: center;
+font-size: 35px;
+font-weight: 600;
+line-height: 140%; /* 65.625px */
+}
+
+.banner {
+    padding: 80px 0;
+}
+
+.banner h3 {
+    color: #FFF;
+font-size: 30px;
+font-weight: 600;
+margin-bottom: 30px;
+}
+
+.banner p {
+    margin-bottom: 30px;
+    width: 550px;
+    line-height: 150%;
+}
+
+.banner img {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Секция с изображениями */
+
+.features {
+    background: url('/new document/img/BG.png') no-repeat center fixed; 
+    background-size: cover;
+    padding: 80px 0;
+}
+
+.features h3,
+.features p {
+    margin-bottom: 20px;
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 140%;
+}
+
+.features h3 {
+    font-size: 30px;
+    font-weight: 700;
+
+}
+
+.features .info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+.features .info .block {
+text-align: center;
+width: 20%;
+margin: 30px 2%;
+}
+
+.features .info .block img {
+    margin-bottom: 16px;
+}
+
+.projects {
+    padding: 100px 0;
+    margin: 0px 50px;
+}
+
+.projects h3 {
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.projects p {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.projects .images {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.projects .see-all {
+    float: none;
+    width: 70px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+/* Форма */
+
+.email {
+    padding-bottom: 120px;
+}
+
+.email h3 {
+    margin-top: 60px;
+    margin-bottom: 16px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.email .block {
+    background: #1C140F;
+    border-radius: 16px;
+    padding: 40px 3%;
+    margin-top: 32px;
+    width: 94%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.email .block h4 {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.email .block p {
+    width: 500px;
+    line-height: 140%;
+}
+
+.email .block input {
+    background: #FFF;
+    outline: none;
+    border: 0;
+    border-radius: 8px;
+    width: 380px;
+    font-family: "Poppins", sans-serif;
+     font-weight: 400;
+     color: #25211d;
+     font-size: 14px;
+     padding: 16px 12px;
+     color: #1C140F;
+     position: relative;
+     right: -95px;
+     z-index: 1;
+     padding-right: 120px;
+}
+
+.email .block input::placeholder {
+     color: #898989;
+}
+
+.email .block button {
+    cursor: pointer;
+    border: 0;
+    padding: 12px 16px;
+    position: relative;
+    z-index: 2;
+    color:#FFF
+}
+
+/* Footer */
+
+footer {
+    background: #000;
+    padding: 50px 50px;
+}
+
+footer .blocks {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .blocks p {
+    width: 300px;
+    margin: 16px 0;
+    line-height: 140%;
+}
+
+footer .blocks h4 {
+    font-weight: 500;
+    font-size: 16px;
+}
+
+footer .blocks ul {
+    list-style: none;
+}
+
+footer .blocks ul li {
+    margin-top: 12px;
+    opacity: 0.8;
+}
+
+footer hr {
+    margin: 30px 0;
+    border: 0;
+    height: 0.6px;
+    background: #ccc;
+}
+
+footer > p {
+    text-align: center;
+}
+
+
+
+
+
+
+
